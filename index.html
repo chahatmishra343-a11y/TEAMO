@@ -1,0 +1,39 @@
+---
+import Layout from '../layouts/Layout.astro';
+import VineFrame from '../components/VineFrame.astro';
+import PetalField from '../components/PetalField.astro';
+---
+<Layout title="Shri — Begin the Journey">
+  <main class="gateway">
+    <div class="paper-texture" aria-hidden="true"></div>
+    <VineFrame />
+    <div class="glow" aria-hidden="true"></div>
+    <PetalField />
+
+    <div class="gateway-content">
+      <h1 class="title-sanskrit">श्रीमद्भागवतम्</h1>
+
+      <p class="creators">
+        <span>SRINIVAS</span>
+        <span class="dot">—</span>
+        <span>CHAHAT</span>
+        <span class="dot">—</span>
+        <span>KUNAL</span>
+      </p>
+
+      <p class="question">Are you ready for the journey?</p>
+
+      <a class="cta" href="/library/">Begin your sacred journey</a>
+    </div>
+  </main>
+</Layout>
+
+<style>
+  /* full CSS is in the zip — timings below */
+  .title-sanskrit { animation: rise-and-stay 1.8s ... 0.3s forwards; }   /* step 1 */
+  .creators        { animation: fade-in 1.4s ... 2.1s forwards; }       /* step 2 */
+  .question        { animation: fade-in 1.4s ... 3.4s forwards; }       /* step 3 */
+  /* petals: see PetalField.astro, delays start at 4.4s */              /* step 4 */
+  .cta             { animation: glow-in 1.6s ... 6.6s forwards; }       /* step 5 */
+  /* step 6 = plain <a href="/library/">, no JS */
+</style>
